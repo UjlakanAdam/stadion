@@ -26,7 +26,6 @@ def newyorkdb():
 
 def csapatszam():
     ossz=0
-    db=0
     i=0
     while i<len(stadion_lista):
         ossz+=stadion_lista[i].csapszam
@@ -35,7 +34,7 @@ def csapatszam():
 
 fajlbeolvasas()
 print(f'\nElső feladat:\nEnnyi stadion van New York-ban: {newyorkdb()}')
-print(csapatszam())
+print(f'Ennyi a csapatszámok összege: {csapatszam()}')
 
 
 
